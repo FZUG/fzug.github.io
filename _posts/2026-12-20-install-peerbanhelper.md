@@ -218,7 +218,7 @@ update_pbh () {
                 cp -r $CACHE_TMP/PeerBanHelper/* $PBH_HOME
                 log_ok "update_jar_and_libs"
                 mv $CACHE_TMP/data $PBH_HOME
-                log_ok "OK: restore_data_dir"
+                log_ok "restore_data_dir"
             else
                 log_info "no_found_data_dir_to_backup"
                 unzip -q $ZIP_DIR/PeerBanHelper*.zip -d $CACHE_TMP
