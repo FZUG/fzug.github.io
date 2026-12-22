@@ -214,7 +214,6 @@ update_pbh () {
                 mv $PBH_HOME/data $CACHE_TMP
                 log_ok "backup_data_dir"
                 rm -rf $PBH_HOME/*
-                unzip -q $ZIP_DIR/PeerBanHelper*.zip -d $PBH_HOME
                 unzip $ZIP_DIR/PeerBanHelper*.zip -d $CACHE_TMP
                 cp -r $CACHE_TMP/PeerBanHelper/* $PBH_HOME
                 log_ok "update_jar_and_libs"
